@@ -1,5 +1,6 @@
 # Baixando ISO do Windows 11 atualizada
 
+
 ![1-01](https://github.com/gbrtnobrega/windowstrack/assets/22843787/2cecb558-478e-47f1-9057-38978a6c2e45)
 
 ![1-02](https://github.com/gbrtnobrega/windowstrack/assets/22843787/bba997bd-0bff-44a3-8653-2376a47ba8c0)
@@ -8,14 +9,19 @@
 
 ![1-04](https://github.com/gbrtnobrega/windowstrack/assets/22843787/d4638e1d-85bd-49f8-bcb5-a6146c283f79)
 
+
 # Baixando Virtualbox
+
+
 ![2-01](https://github.com/gbrtnobrega/windowstrack/assets/22843787/75c4e43c-9433-4661-a11a-d04db36761d2)
 
 ![2-02](https://github.com/gbrtnobrega/windowstrack/assets/22843787/83e0a1fc-c262-4ef6-96b5-40c9bfde3687)
 
 ![2-03](https://github.com/gbrtnobrega/windowstrack/assets/22843787/1853fa73-300e-4f24-b5e1-e402bde44ef4)
 
+
 # Instalando Virtualbox
+
 
 ![3-01](https://github.com/gbrtnobrega/windowstrack/assets/22843787/b1489626-f79a-4344-bf88-56f6baf1669b)
 ![3-02](https://github.com/gbrtnobrega/windowstrack/assets/22843787/74897277-d52c-4eae-9424-2055dfe09d1e)
@@ -24,13 +30,17 @@
 ![3-05](https://github.com/gbrtnobrega/windowstrack/assets/22843787/129d60c7-78d3-4c4a-a150-542a57b39842)
 ![3-06](https://github.com/gbrtnobrega/windowstrack/assets/22843787/3350f7a4-1622-4f2e-be36-e204ea29a8ee)
 
+
 # Baixando wireshark
+
 
 ![4-01](https://github.com/gbrtnobrega/windowstrack/assets/22843787/16bf4f90-ffe3-488a-837b-a8f9f4695fe8)
 
 ![4-02](https://github.com/gbrtnobrega/windowstrack/assets/22843787/c4e7f1e8-289c-40ec-9462-849d499e1831)
 
+
 # Instalando wireshark
+
 
 ![5-01](https://github.com/gbrtnobrega/windowstrack/assets/22843787/bc6e62b0-6f80-42d7-8f5b-6dc8819bb681)
 
@@ -74,11 +84,14 @@
 
 
 ### Dica: Pode ser que o Wireshark peça pra reiniciar ao final da instalação
+
 ![5-21b](https://github.com/gbrtnobrega/windowstrack/assets/22843787/30f23c72-bc7d-4456-be51-c17fbda0df9d)
 
 ![5-21a](https://github.com/gbrtnobrega/windowstrack/assets/22843787/c3abfbdf-f5f9-4e69-b54b-781d2af6af25)
 
+
 # Iniciando wireshark
+
 
 ![6-01](https://github.com/gbrtnobrega/windowstrack/assets/22843787/b0fb223c-6bef-4c74-a73a-bb884e7ec1a4)
 
@@ -90,7 +103,9 @@
 
 ![6-05](https://github.com/gbrtnobrega/windowstrack/assets/22843787/4e0571bd-4e90-4562-bec6-e3c646e66d37)
 
+
 # Criando a VM
+
 
 ![7-01](https://github.com/gbrtnobrega/windowstrack/assets/22843787/16da3c9d-8bbd-45f3-a9cf-692168863554)
 
@@ -106,18 +121,82 @@
 
 ![7-08](https://github.com/gbrtnobrega/windowstrack/assets/22843787/05426da4-b169-42ce-ba36-7c330326f02f)
 
-![7-09](https://github.com/gbrtnobrega/windowstrack/assets/22843787/96532d29-33b4-40fd-a09e-1cef41046930)
+![7-10](https://github.com/gbrtnobrega/windowstrack/assets/22843787/79e5fe09-ecb7-4687-a6e1-05af3e9fa75a)
+
 
 ### Dica: VM Windows 11 TEM que ter 4 GB de RAM!
 
+
 ![7-04](https://github.com/gbrtnobrega/windowstrack/assets/22843787/01ec1fc2-c13f-4f88-8394-523cc42dfb7f)
+
 
 ### Dica: Configurando o IP da VM para que fique fixo no roteador
 
-![7-10](https://github.com/gbrtnobrega/windowstrack/assets/22843787/79e5fe09-ecb7-4687-a6e1-05af3e9fa75a)
+
+![7-09](https://github.com/gbrtnobrega/windowstrack/assets/22843787/96532d29-33b4-40fd-a09e-1cef41046930)
+
 
 # Setup Windows
 
+![8-01](https://github.com/gbrtnobrega/windowstrack/assets/22843787/7798468d-3c22-4809-8614-81bf001aed8e)
+
+![8-02](https://github.com/gbrtnobrega/windowstrack/assets/22843787/8367887c-522d-4297-b8e9-88c666996e5c)
+
+![8-03](https://github.com/gbrtnobrega/windowstrack/assets/22843787/c4781e19-2c77-4610-a1ea-0a36fac3c381)
+
+![8-04](https://github.com/gbrtnobrega/windowstrack/assets/22843787/edbc1327-5f37-412b-9811-0ad65f7403a2)
+
+![8-05](https://github.com/gbrtnobrega/windowstrack/assets/22843787/53e84d85-7cb4-453f-b30d-61a570c1b223)
+
+![8-06](https://github.com/gbrtnobrega/windowstrack/assets/22843787/6378a572-d7b7-44e1-b35d-f96e418e9998)
+
+![8-07](https://github.com/gbrtnobrega/windowstrack/assets/22843787/a147465d-ce4a-431e-b106-c584b59400fc)
+
+![8-08](https://github.com/gbrtnobrega/windowstrack/assets/22843787/abeeeeaf-c656-484f-9525-8498c1e205d5)
+
+
 # Windows OOBE
+
+![9-01](https://github.com/gbrtnobrega/windowstrack/assets/22843787/08c8f237-86a5-4ebf-aea5-4381ea851426)
+
+![9-05](https://github.com/gbrtnobrega/windowstrack/assets/22843787/78fcfec3-5930-4af7-a133-e0baf98e5e4c)
+
+![9-06](https://github.com/gbrtnobrega/windowstrack/assets/22843787/ef10428f-5529-4499-a5b6-fba7f97997c6)
+
+![9-07](https://github.com/gbrtnobrega/windowstrack/assets/22843787/97750ce2-9c11-488c-888e-ad350dbe42fb)
+
+![9-08](https://github.com/gbrtnobrega/windowstrack/assets/22843787/11c58911-dbef-4472-a191-42fa2c07f7a3)
+
+![9-09](https://github.com/gbrtnobrega/windowstrack/assets/22843787/90bfdb09-7a6b-4a00-aab9-4a17affc541b)
+
+![9-10](https://github.com/gbrtnobrega/windowstrack/assets/22843787/85328bcf-166b-46ae-a232-611a7db45fb8)
+
+![9-11](https://github.com/gbrtnobrega/windowstrack/assets/22843787/6a1fbc0f-21a6-4c6b-bed0-c9660fc5af26)
+
+![9-12](https://github.com/gbrtnobrega/windowstrack/assets/22843787/c3d16c5a-4ce3-4564-8053-e40e32ea7511)
+
+![9-13](https://github.com/gbrtnobrega/windowstrack/assets/22843787/0abfd334-73a3-4b02-90ac-99e65d9520fc)
+
+![9-14](https://github.com/gbrtnobrega/windowstrack/assets/22843787/36309775-9853-40f6-8fea-f9b3ad2f257e)
+
+![9-15](https://github.com/gbrtnobrega/windowstrack/assets/22843787/e8438229-2112-434e-a287-a3808c3f549c)
+
+![9-16](https://github.com/gbrtnobrega/windowstrack/assets/22843787/84c7a6c8-6523-4419-8adb-36ba2388074e)
+
+![9-17](https://github.com/gbrtnobrega/windowstrack/assets/22843787/0b6498bc-9986-49b1-95af-aab168c94e67)
+
+![9-18](https://github.com/gbrtnobrega/windowstrack/assets/22843787/02c5fe0a-58d8-4b57-822a-202e4396581e)
+
+![9-19](https://github.com/gbrtnobrega/windowstrack/assets/22843787/1d0c4bda-ffb8-4d4c-8d6f-dc9d1a04575f)
+
+
 ### Dica: Macete para que o Windows não exija conta Microsoft
+
+![9-02](https://github.com/gbrtnobrega/windowstrack/assets/22843787/70070362-b7c8-46f4-aa32-d19664f55d4b)
+
+![9-03](https://github.com/gbrtnobrega/windowstrack/assets/22843787/9dc79899-a5eb-4186-b0e4-4b5578b85ad2)
+
+![9-04](https://github.com/gbrtnobrega/windowstrack/assets/22843787/aa18ed77-8b49-4cc9-a84c-3c3d60bb9326)
+
+
 # Encerrando o wireshark e salvando o arquivo de captura

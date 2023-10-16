@@ -126,18 +126,19 @@
 
 
 ### Dica: VM Windows 11 TEM que ter 4 GB de RAM!
-
+* Uma máquina virtual para o Windows 11 deve ter pelo menos 4 GB de RAM alocados. Caso contrário, a instalação do Windows 11 pode falhar ou o sistema operacional pode funcionar incorretamente.
 
 ![7-04](https://github.com/gbrtnobrega/windowstrack/assets/22843787/01ec1fc2-c13f-4f88-8394-523cc42dfb7f)
 
 
 ### Dica: Configurando o IP da VM para que fique fixo no roteador
-
+* Para que a máquina virtual tenha um endereço IP fixo na rede, foi necessário configurar o adaptador de rede da máquina virtual para usar um endereço IP estático. O endereço IP estático foi definido no roteador para que a máquina virtual sempre receba o mesmo endereço IP, mesmo que o roteador seja reiniciado.
 
 ![7-09](https://github.com/gbrtnobrega/windowstrack/assets/22843787/96532d29-33b4-40fd-a09e-1cef41046930)
 
 
-# Setup Windows
+# Configurando o Windows
+* Após a instalação do Windows 11, foi necessário configurar o sistema operacional para que pudesse ser usado.
 
 ![8-01](https://github.com/gbrtnobrega/windowstrack/assets/22843787/7798468d-3c22-4809-8614-81bf001aed8e)
 
@@ -157,6 +158,8 @@
 
 
 # Windows OOBE
+
+* As configurações básicas incluíram a seleção de um idioma, um layout de teclado e uma região. 
 
 ![9-01](https://github.com/gbrtnobrega/windowstrack/assets/22843787/08c8f237-86a5-4ebf-aea5-4381ea851426)
 
@@ -192,6 +195,7 @@
 
 
 ### Dica: Macete para que o Windows não exija conta Microsoft
+* Para que o Windows 11 não exija uma conta Microsoft, é possível realizar um pequeno truque durante o processo de instalação.
 
 ![9-02](https://github.com/gbrtnobrega/windowstrack/assets/22843787/70070362-b7c8-46f4-aa32-d19664f55d4b)
 
@@ -201,6 +205,7 @@
 
 
 # Encerrando o wireshark e salvando o arquivo de captura
+* Após a captura dos pacotes de rede, o Wireshark foi encerrado e o arquivo de captura foi salvo. O arquivo de captura foi salvo no formato .pcap, que é um formato padrão para arquivos de captura de rede.
 
 ![10-1](https://github.com/gbrtnobrega/windowstrack/assets/22843787/b0910836-7fc8-4e59-b3d4-f95e6b06785e)
 

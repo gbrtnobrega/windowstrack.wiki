@@ -1,5 +1,5 @@
 # Baixando ISO do Windows 11 atualizada
-
+* Para iniciar o processo de instalação do Windows 11, foi necessário baixar a ISO atualizada do sistema operacional. O download foi realizado no site oficial da Microsoft e levou cerca de 2 horas.
 
 ![1-01](https://github.com/gbrtnobrega/windowstrack/assets/22843787/2cecb558-478e-47f1-9057-38978a6c2e45)
 
@@ -11,7 +11,7 @@
 
 
 # Baixando Virtualbox
-
+* Para criar uma máquina virtual para instalar o Windows 11, foi necessário baixar o VirtualBox, um software de virtualização. O download foi realizado no site oficial do VirtualBox e levou cerca de 2 minutos.
 
 ![2-01](https://github.com/gbrtnobrega/windowstrack/assets/22843787/75c4e43c-9433-4661-a11a-d04db36761d2)
 
@@ -21,7 +21,7 @@
 
 
 # Instalando Virtualbox
-
+* Após baixar o VirtualBox, foi necessário instalá-lo no computador host. A instalação foi realizada seguindo as instruções fornecidas no site oficial do VirtualBox. O processo de instalação levou cerca de 10 minutos e foi concluído sem problemas.
 
 ![3-01](https://github.com/gbrtnobrega/windowstrack/assets/22843787/b1489626-f79a-4344-bf88-56f6baf1669b)
 ![3-02](https://github.com/gbrtnobrega/windowstrack/assets/22843787/74897277-d52c-4eae-9424-2055dfe09d1e)
@@ -32,7 +32,7 @@
 
 
 # Baixando wireshark
-
+* Para capturar os pacotes de rede durante a instalação do Windows 11, foi necessário baixar o Wireshark, um analisador de protocolo de rede. O download foi realizado no site oficial do Wireshark e levou cerca de 5 minutos.
 
 ![4-01](https://github.com/gbrtnobrega/windowstrack/assets/22843787/16bf4f90-ffe3-488a-837b-a8f9f4695fe8)
 
@@ -40,7 +40,7 @@
 
 
 # Instalando wireshark
-
+* Após baixar o Wireshark, foi necessário instalá-lo no computador host. A instalação foi realizada seguindo as instruções fornecidas no site oficial do Wireshark. O processo de instalação levou cerca de 5 minutos e foi concluído sem problemas.
 
 ![5-01](https://github.com/gbrtnobrega/windowstrack/assets/22843787/bc6e62b0-6f80-42d7-8f5b-6dc8819bb681)
 
@@ -84,6 +84,7 @@
 
 
 ### Dica: Pode ser que o Wireshark peça pra reiniciar ao final da instalação
+* Ao final da instalação do Wireshark, é possível que o software solicite uma reinicialização do computador host. Isso ocorre porque o Wireshark pode fazer alterações no sistema operacional que podem exigir uma reinicialização para serem aplicadas.
 
 ![5-21b](https://github.com/gbrtnobrega/windowstrack/assets/22843787/30f23c72-bc7d-4456-be51-c17fbda0df9d)
 
@@ -91,7 +92,7 @@
 
 
 # Iniciando wireshark
-
+* O Wireshark foi iniciado no computador host para capturar os pacotes de rede durante a instalação do Windows 11.
 
 ![6-01](https://github.com/gbrtnobrega/windowstrack/assets/22843787/b0fb223c-6bef-4c74-a73a-bb884e7ec1a4)
 
@@ -105,7 +106,7 @@
 
 
 # Criando a VM
-
+* Para instalar o Windows 11 em uma máquina virtual, foi necessário criar uma nova máquina virtual no VirtualBox. A máquina virtual foi criada seguindo as instruções fornecidas no site oficial do VirtualBox. O processo de criação levou cerca de 10 minutos e foi concluído sem problemas.
 
 ![7-01](https://github.com/gbrtnobrega/windowstrack/assets/22843787/16da3c9d-8bbd-45f3-a9cf-692168863554)
 

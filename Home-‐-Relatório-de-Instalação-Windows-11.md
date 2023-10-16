@@ -9,7 +9,7 @@ Windows 11 Pro (ISO atualizada)
 * Wireshark 3.6.8
 
 Integrantes:
+* Gabriel Brito Nóbrega
 * José Vicente Lima Garros
-* 
-* 
+* Pedro Fernandes Bahury
 *

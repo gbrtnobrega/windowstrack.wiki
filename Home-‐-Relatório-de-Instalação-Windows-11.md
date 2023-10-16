@@ -1,6 +1,6 @@
 Hardware:
-
-* Máquina virtual: Intel Core i5-12500, 4 GB de RAM, SSD de 50 GB]
+* Máquina host: 
+* Máquina virtual: 2 núcleos / 4 GB RAM / 80 GB disco
 
 Software:
 
@@ -12,4 +12,4 @@ Integrantes:
 * Gabriel Brito Nóbrega
 * José Vicente Lima Garros
 * Pedro Fernandes Bahury
-*
+* Gabriel Gomes Bandeira

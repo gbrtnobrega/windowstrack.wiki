@@ -1,5 +1,5 @@
 Hardware:
-* Máquina host: 
+* Máquina host: i3-6006U / 8 GB RAM / SSD 512 GB SATA
 * Máquina virtual: 2 núcleos / 4 GB RAM / 80 GB disco
 
 Software:

@@ -73,12 +73,51 @@
 ![5-20](https://github.com/gbrtnobrega/windowstrack/assets/22843787/f15be73d-9dab-4981-99e5-2d893683643c)
 
 
-### Pode ser que o Wireshark peça pra reiniciar ao final da instalação, por isso está dividido em a e b
+### Dica: Pode ser que o Wireshark peça pra reiniciar ao final da instalação
+![5-21b](https://github.com/gbrtnobrega/windowstrack/assets/22843787/30f23c72-bc7d-4456-be51-c17fbda0df9d)
+
+![5-21a](https://github.com/gbrtnobrega/windowstrack/assets/22843787/c3abfbdf-f5f9-4e69-b54b-781d2af6af25)
+
 # Iniciando wireshark
+
+![6-01](https://github.com/gbrtnobrega/windowstrack/assets/22843787/b0fb223c-6bef-4c74-a73a-bb884e7ec1a4)
+
+![6-02](https://github.com/gbrtnobrega/windowstrack/assets/22843787/f0cb98c5-8551-40df-a76a-1c5e40e38b33)
+
+![6-03](https://github.com/gbrtnobrega/windowstrack/assets/22843787/c52d098d-a806-4243-9505-6ea6fbaa501e)
+
+![6-04](https://github.com/gbrtnobrega/windowstrack/assets/22843787/a0a40b20-0ed6-4265-b0fb-16c86798c163)
+
+![6-05](https://github.com/gbrtnobrega/windowstrack/assets/22843787/4e0571bd-4e90-4562-bec6-e3c646e66d37)
+
 # Criando a VM
-### VM Windows 11 TEM que ter 4 GB de RAM!
-### Configurando o IP da VM para que fique fixo no roteador
+
+![7-01](https://github.com/gbrtnobrega/windowstrack/assets/22843787/16da3c9d-8bbd-45f3-a9cf-692168863554)
+
+![7-02](https://github.com/gbrtnobrega/windowstrack/assets/22843787/fd897d1a-df43-4175-aac8-f0007161c796)
+
+![7-03](https://github.com/gbrtnobrega/windowstrack/assets/22843787/eba767b6-17c3-4c31-84ef-fbe6bf7c6521)
+
+![7-05](https://github.com/gbrtnobrega/windowstrack/assets/22843787/f49281bb-9db3-4b8f-910f-fddfc6a82b8b)
+
+![7-06](https://github.com/gbrtnobrega/windowstrack/assets/22843787/c83c35e8-3660-4f55-ab7b-188a19c5e685)
+
+![7-07](https://github.com/gbrtnobrega/windowstrack/assets/22843787/3444219f-e319-45d8-b4be-a8e6bd86a9ba)
+
+![7-08](https://github.com/gbrtnobrega/windowstrack/assets/22843787/05426da4-b169-42ce-ba36-7c330326f02f)
+
+![7-09](https://github.com/gbrtnobrega/windowstrack/assets/22843787/96532d29-33b4-40fd-a09e-1cef41046930)
+
+### Dica: VM Windows 11 TEM que ter 4 GB de RAM!
+
+![7-04](https://github.com/gbrtnobrega/windowstrack/assets/22843787/01ec1fc2-c13f-4f88-8394-523cc42dfb7f)
+
+### Dica: Configurando o IP da VM para que fique fixo no roteador
+
+![7-10](https://github.com/gbrtnobrega/windowstrack/assets/22843787/79e5fe09-ecb7-4687-a6e1-05af3e9fa75a)
+
 # Setup Windows
+
 # Windows OOBE
-### Macete para que o Windows não exija conta Microsoft
+### Dica: Macete para que o Windows não exija conta Microsoft
 # Encerrando o wireshark e salvando o arquivo de captura

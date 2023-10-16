@@ -200,3 +200,10 @@
 
 
 # Encerrando o wireshark e salvando o arquivo de captura
+
+![10-1](https://github.com/gbrtnobrega/windowstrack/assets/22843787/b0910836-7fc8-4e59-b3d4-f95e6b06785e)
+
+![10-2](https://github.com/gbrtnobrega/windowstrack/assets/22843787/4a087722-8807-40e3-92f5-152fb7efb6f4)
+
+![10-3](https://github.com/gbrtnobrega/windowstrack/assets/22843787/a5d1927d-10de-4fc1-a490-ebb2254784e7)
+
